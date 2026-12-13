@@ -1,8 +1,6 @@
 # Case Study Review: Completeness, Analytical Rigor & Code Feedback
 
-Great start on the Bellabeat Case Study! You have a clean narrative flow (Business Task → Data Sources → Cleaning → Analysis → Recommendations), a reusable custom `ggplot2` theme, and you already called out key dataset limitations (small sample size, short window, Fitbit-as-proxy).
-
-Below is a structured review covering **analytical flaws**, **data cleaning & R code issues**, **visualization/document polish**, and **repository completeness**. Rather than rewriting your code for you, each item explains **what the issue is**, **why it matters**, and **how to investigate and fix it yourself**.
+This review covers **analytical flaws**, **data cleaning & R code issues**, **visualization/document issues**, and **repository completeness gaps**. Each item explains **what is broken**, **why it matters**, and **how to investigate and fix it yourself**.
 
 ---
 
